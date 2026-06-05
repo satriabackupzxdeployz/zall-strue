@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>FF Likes By zall.id — Premium Services</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  
+  <style>
+    :root {
+        --primary: #00ff9d;
+        --accent: #ff00aa;
+        --glass: rgba(20, 20, 35, 0.85);
+        --glass-border: rgba(255, 255, 255, 0.12);
+    }
+
+    [data-theme="light"] {
+        --glass: rgba(255, 255, 255, 0.9);
+        --glass-border: rgba(0, 0, 0, 0.15);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+        font-family: 'Inter', sans-serif;
+        background: linear-gradient(135deg, #0a0a0a, #1a0033);
+        color: #e0e0e0;
+        min-height: 100vh;
+        padding-bottom: 110px;
+        transition: all 0.4s;
+    }
+
+    [data-theme="light"] body {
+        background: linear-gradient(135deg, #f0f0f0, #e0d0ff);
+        color: #222;
+    }
+
+    .header {
+        text-align: center;
+        padding: 15px 20px;
+        background: rgba(10,10,10,0.9);
+        backdrop-filter: blur(10px);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo-title {
+        font-family: 'Orbitron', sans-serif;
+        font-size: 1.7rem;
+        font-weight: 900;
+        background: linear-gradient(90deg, #00ff9d, #ff00aa);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .theme-toggle {
+        background: none;
+        border: none;
+        font-size: 1.4rem;
+        cursor: pointer;
+        color: inherit;
+    }
+
+    .bottom-navbar {
+        position: fixed;
+        bottom: 15px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: var(--glass);
+        backdrop-filter: blur(20px);
+        border: 1px solid var(--glass-border);
+        border-radius: 60px;
+        padding: 10px 12px;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        z-index: 999;
+        max-width: 440px;
+        width: calc(100% - 30px);
+    }
+
+    .nav-item {
+        padding: 10px 14px;
+        color: #ddd;
+        font-weight: 500;
+        border-radius: 50px;
+        cursor: pointer;
+        transition: all 0.3s;
+        font-size: 0.92rem;
+    }
+
+    [data-theme="light"] .nav-item { color: #222; }
+
+    .nav-item.active, .nav-item:hover {
+        background: rgba(255, 0, 170, 0.35);
+        color: white;
+    }
+
+    .nav-support {
+        margin-left: auto;
+        padding: 10px 16px;
+        background: #25D366;
+        color: white;
+        border-radius: 50px;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+    .section { padding: 30px 20px; display: none; }
+    .section.active { display: block; }
+
+    .section-title {
+        text-align: center;
+        font-family: 'Orbitron', sans-serif;
+        font-size: 2rem;
+        margin-bottom: 30px;
+        background: linear-gradient(90deg, #fff, var(--primary));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .paket-card, .apk-card {
+        background: rgba(255,255,255,0.08);
+        border: 1px solid rgba(255,255,255,0.15);
+        border-radius: 22px;
+        padding: 22px 16px;
+        text-align: center;
+        cursor: pointer;
+        transition: all 0.4s;
+        backdrop-filter: blur(16px);
+    }
+
+    [data-theme="light"] .paket-card,
+    [data-theme="light"] .apk-card {
+        background: white;
+        border: 1px solid #ddd;
+        color: #222;
+    }
+  </style>
+</head>
+<body data-theme="dark">
+
+  <!-- Header -->
+  <div class="header">
+    <span class="logo-title">FF Likes By zall.id</span>
+    <button class="theme-toggle" onclick="toggleTheme()" title="Ubah Tema">
+      <i class="fa-solid fa-moon"></i>
+    </button>
+  </div>
+
+  <!-- Likes Section -->
+  <div id="section1" class="section active">
+    <div style="text-align:center; padding:40px 20px 20px;">
+      <h1 style="font-family:Orbitron; font-size:2.8rem; font-weight:900;">Suntik Likes<br><span style="background:linear-gradient(90deg,#00ff9d,#ff00aa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">Premium</span></h1>
+      <img src="https://cdn.phototourl.com/free/2026-06-02-cb027d8f-db1c-4cad-9c7a-dab6bb5044dd.png" alt="Banner" style="max-width:860px;width:100%;margin:25px auto;border-radius:24px;">
+    </div>
+
+    <h2 class="section-title">📌 Paket Reguler</h2>
+    <div style="max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px;">
+      <div class="paket-card" onclick="pesanLangsung(100,2500)"><div style="font-size:1.25rem;font-weight:700;">100 Likes</div><div style="color:var(--primary);font-size:1.6rem;font-weight:800;">Rp 2.500</div></div>
+      <div class="paket-card" onclick="pesanLangsung(220,7000)"><div style="font-size:1.25rem;font-weight:700;">220 Likes</div><div style="color:var(--primary);font-size:1.6rem;font-weight:800;">Rp 7.000</div></div>
+    </div>
+
+    <h2 class="section-title">👑 Paket VIP</h2>
+    <div style="max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px;">
+      <div class="paket-card" onclick="pesanLangsung(100,9000,'5 Hari')"><small>VIP</small><div style="font-size:1.25rem;font-weight:700;">100 Likes</div><div style="color:var(--primary);font-size:1.6rem;font-weight:800;">Rp 9.000</div><small>5 Hari</small></div>
+      <div class="paket-card" onclick="pesanLangsung(100,19000,'10 Hari')"><small>VIP</small><div style="font-size:1.25rem;font-weight:700;">100 Likes</div><div style="color:var(--primary);font-size:1.6rem;font-weight:800;">Rp 19.000</div><small>10 Hari</small></div>
+      <div class="paket-card" onclick="pesanLangsung(100,28000,'15 Hari')"><small>VIP</small><div style="font-size:1.25rem;font-weight:700;">100 Likes</div><div style="color:var(--primary);font-size:1.6rem;font-weight:800;">Rp 28.000</div><small>15 Hari</small></div>
+    </div>
+  </div>
+
+  <!-- ID Cantik -->
+  <div id="section2" class="section">
+    <h2 class="section-title">💎 ID Cantik</h2>
+    <div style="max-width:820px;margin:0 auto;text-align:center;">
+      <img src="https://cdn.phototourl.com/free/2026-06-02-e11d23ef-b267-49e4-99ce-b1aaa3fec6b6.png" style="width:100%;border-radius:22px;">
+      <p style="margin-top:20px;font-size:1.2rem;"><strong>ID Cantik:</strong> 14444235555</p>
+    </div>
+  </div>
+
+  <!-- Rental Akun -->
+  <div id="section3" class="section">
+    <h2 class="section-title">🎮 Rental Akun FF</h2>
+    <div style="max-width:820px;margin:0 auto;text-align:center;">
+      <img src="https://lh3.googleusercontent.com/d/1nwTaSC0hVMF8gidgRyXWccP7APrwPjRl" style="width:100%;border-radius:22px;margin-bottom:25px;">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:15px;">
+        <div class="paket-card" onclick="pesanRental('1 Jam',1000)">1 Jam = Rp 1.000</div>
+        <div class="paket-card" onclick="pesanRental('3 Jam',2000)">3 Jam = Rp 2.000</div>
+        <div class="paket-card" onclick="pesanRental('Paket School',6000)">Paket School = Rp 6.000</div>
+        <div class="paket-card" onclick="pesanRental('24 Jam',14000)">24 Jam = Rp 14.000</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- APK Premium -->
+  <div id="section4" class="section">
+    <h2 class="section-title">🔥 APK Premium</h2>
+    <div style="max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px;">
+      <div class="apk-card" onclick="pesanLangsung('Alight Motion', 5000, '1 Bulan')">
+        <div style="font-size:1.25rem;font-weight:700;">Alight Motion</div>
+        <div style="color:var(--primary);font-size:1.6rem;font-weight:800;">Rp 5.000</div>
+        <small>1 Bulan</small>
+      </div>
+      <div class="apk-card" onclick="pesanLangsung('YouTube Premium', 3000, '1 Bulan')">
+        <div style="font-size:1.25rem;font-weight:700;">YouTube Premium</div>
+        <div style="color:var(--primary);font-size:1.6rem;font-weight:800;">Rp 3.000</div>
+        <small>1 Bulan</small>
+      </div>
+      <div class="apk-card" onclick="pesanLangsung('Viu Premium', 3000, '1 Tahun')">
+        <div style="font-size:1.25rem;font-weight:700;">Viu Premium</div>
+        <div style="color:var(--primary);font-size:1.6rem;font-weight:800;">Rp 3.000</div>
+        <small>1 Tahun</small>
+      </div>
+      <div class="apk-card" onclick="pesanLangsung('Canva Premium', 2000, '1 Bulan')">
+        <div style="font-size:1.25rem;font-weight:700;">Canva Premium</div>
+        <div style="color:var(--primary);font-size:1.6rem;font-weight:800;">Rp 2.000</div>
+        <small>1 Bulan</small>
+      </div>
+      <div class="apk-card" onclick="pesanLangsung('CapCut Premium', 12000, '1 Bulan')">
+        <div style="font-size:1.25rem;font-weight:700;">CapCut Premium</div>
+        <div style="color:var(--primary);font-size:1.6rem;font-weight:800;">Rp 12.000</div>
+        <small>1 Bulan</small>
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div id="section5" class="section">
+    <h2 class="section-title">❓ FAQ</h2>
+    <div style="max-width:800px;margin:0 auto;">
+      <div onclick="toggleFAQ(this)" style="background:var(--glass);margin:10px 0;border-radius:16px;padding:15px 20px;cursor:pointer;">Berapa lama proses likes? <span style="float:right;">▼</span></div>
+      <div style="padding:0 20px 15px;display:none;">Likes masuk 5-30 menit setelah konfirmasi.</div>
+      
+      <div onclick="toggleFAQ(this)" style="background:var(--glass);margin:10px 0;border-radius:16px;padding:15px 20px;cursor:pointer;">Apakah aman? <span style="float:right;">▼</span></div>
+      <div style="padding:0 20px 15px;display:none;">Aman 100%. Tidak merusak akun.</div>
+    </div>
+  </div>
+
+  <!-- Bottom Navbar -->
+  <div class="bottom-navbar">
+    <div class="nav-item active" onclick="showSection(1)">Likes</div>
+    <div class="nav-item" onclick="showSection(2)">ID Cantik</div>
+    <div class="nav-item" onclick="showSection(3)">Rental</div>
+    <div class="nav-item" onclick="showSection(4)">APK Prem</div>
+    <div class="nav-item" onclick="showSection(5)">FAQ</div>
+    <div class="nav-support" onclick="window.open('https://wa.me/6283866432010','_blank')">
+      <i class="fa-brands fa-whatsapp"></i> CS
+    </div>
+  </div>
+
+  <!-- ==================== ORDER PANEL DENGAN TOMBOL CLOSE ==================== -->
+  <div id="orderPanel" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.95); z-index:9999; justify-content:center; align-items:center; padding:20px;">
+    <div style="background:rgba(20,20,35,0.98); max-width:460px; width:100%; border-radius:24px; padding:20px; position:relative;">
+      
+      <!-- Tombol Close -->
+      <button onclick="hideOrderPanel()" 
+              style="position:absolute; top:12px; right:15px; background:none; border:none; font-size:32px; color:#aaa; cursor:pointer; line-height:1;">
+        ✕
+      </button>
+
+      <h2 style="text-align:center;margin-bottom:20px;">Konfirmasi Order</h2>
+      
+      <input type="text" id="uidInput" placeholder="Masukkan UID / Email / No HP" 
+             style="width:100%;padding:15px;border-radius:16px;border:1px solid #555;background:#111;color:white;margin-bottom:15px;">
+      
+      <div style="background:rgba(0,255,157,0.15);border:1px solid #00ff9d;padding:16px;border-radius:16px;text-align:center;margin:15px 0;">
+        💰 Transfer ke DANA<br>
+        <strong>083866432010</strong><br>
+        <button onclick="copyDana()" style="margin-top:10px;padding:8px 20px;background:#00ff9d;color:black;border:none;border-radius:12px;font-weight:bold;">📋 Salin Nomor DANA</button>
+      </div>
+
+      <button onclick="kirimKeWA()" style="width:100%;padding:16px;background:#25D366;color:white;border:none;border-radius:16px;font-size:1.1rem;">Kirim ke WhatsApp</button>
+    </div>
+  </div>
+
+  <footer style="text-align:center;padding:40px 20px;color:#666;font-size:0.9rem;">
+    <p><i class="fa-solid fa-crown"></i> FF Likes By zall.id</p>
+    <p>© 2026</p>
+  </footer>
+
+  <script>
+    let currentOrder = null;
+
+    function showSection(n) {
+      document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+      document.getElementById('section' + n).classList.add('active');
+      document.querySelectorAll('.nav-item').forEach((item, i) => item.classList.toggle('active', i === n-1));
+    }
+
+    function pesanLangsung(nama, harga, durasi = '') {
+      currentOrder = {nama, harga, durasi};
+      document.getElementById('orderPanel').style.display = 'flex';
+    }
+
+    function pesanRental(nama, harga) {
+      currentOrder = {nama, harga};
+      document.getElementById('orderPanel').style.display = 'flex';
+    }
+
+    function hideOrderPanel() {
+      document.getElementById('orderPanel').style.display = 'none';
+    }
+
+    function copyDana() {
+      navigator.clipboard.writeText("083866432010").then(() => alert("✅ Nomor DANA berhasil disalin!"));
+    }
+
+    function toggleTheme() {
+      const body = document.body;
+      const isLight = body.getAttribute('data-theme') === 'light';
+      body.setAttribute('data-theme', isLight ? 'dark' : 'light');
+      const icon = document.querySelector('.theme-toggle i');
+      icon.classList.toggle('fa-moon', isLight);
+      icon.classList.toggle('fa-sun', !isLight);
+    }
+
+    function toggleFAQ(el) {
+      const answer = el.nextElementSibling;
+      answer.style.display = answer.style.display === 'block' ? 'none' : 'block';
+    }
+
+    function kirimKeWA() {
+      const uid = document.getElementById('uidInput').value.trim();
+      if (!uid) return alert("Harap isi UID / Email / No HP!");
+
+      let msg = `Halo zall.id,%0A%0ASudah transfer ke DANA 083866432010%0AData: ${uid}%0A`;
+      if (currentOrder) {
+        msg += `Paket: ${currentOrder.nama}%0A`;
+        if (currentOrder.durasi) msg += `Durasi: ${currentOrder.durasi}%0A`;
+        msg += `Harga: Rp ${currentOrder.harga}%0A`;
+      }
+      window.open(`https://wa.me/6283866432010?text=${msg}`, "_blank");
+      hideOrderPanel();
+    }
+
+    window.onload = () => showSection(1);
+  </script>
+</body>
+</html>
